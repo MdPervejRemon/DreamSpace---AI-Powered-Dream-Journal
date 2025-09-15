@@ -388,12 +388,6 @@ This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) 
 - **Dream Research Community** for interpretation methodologies and symbolism studies
 - **Beta Testers** for valuable feedback and bug reports
 
-## Support
-
-- **Bug Reports**: [GitHub Issues](https://github.com/yourusername/dreamspace/issues)
-- **Feature Requests**: [GitHub Discussions](https://github.com/yourusername/dreamspace/discussions)
-- **Contact**: your.email@example.com
-- **Documentation**: [Wiki](https://github.com/yourusername/dreamspace/wiki)
 
 ---
 
@@ -403,7 +397,5 @@ This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) 
 
 *Made with ❤️ using Flutter*
 
-[![GitHub stars](https://img.shields.io/github/stars/yourusername/dreamspace?style=social)](https://github.com/yourusername/dreamspace)
-[![GitHub forks](https://img.shields.io/github/forks/yourusername/dreamspace?style=social)](https://github.com/yourusername/dreamspace)
 
 </div>
