@@ -1,0 +1,171 @@
+{
+  "symbols": {
+    "water": {
+      "keywords": ["water", "ocean", "sea", "river", "lake", "rain", "swimming", "drowning", "flood"],
+      "meaning": "Emotions and subconscious feelings",
+      "interpretation": "Water often represents your emotional state and unconscious mind. Clear water suggests clarity of emotions, while murky water may indicate confusion or repressed feelings.",
+      "category": "emotions"
+    },
+    "flying": {
+      "keywords": ["flying", "soaring", "floating", "wings", "airplane", "helicopter", "bird"],
+      "meaning": "Freedom and liberation",
+      "interpretation": "Flying dreams often symbolize a desire for freedom, escape from limitations, or rising above challenges. They can indicate feelings of empowerment and transcendence.",
+      "category": "freedom"
+    },
+    "falling": {
+      "keywords": ["falling", "dropping", "plummeting", "cliff", "height", "slip"],
+      "meaning": "Loss of control or anxiety",
+      "interpretation": "Falling dreams typically represent feelings of losing control, anxiety about failure, or fear of letting go. They may reflect insecurity or overwhelming situations in waking life.",
+      "category": "anxiety"
+    },
+    "death": {
+      "keywords": ["death", "dying", "funeral", "grave", "cemetery", "corpse", "ghost"],
+      "meaning": "Transformation and new beginnings",
+      "interpretation": "Death in dreams rarely predicts actual death. Instead, it often symbolizes the end of one phase of life and the beginning of another, representing transformation and renewal.",
+      "category": "transformation"
+    },
+    "animals": {
+      "keywords": ["dog", "cat", "snake", "spider", "lion", "tiger", "bear", "wolf", "bird", "fish"],
+      "meaning": "Instincts and natural behaviors",
+      "interpretation": "Animals in dreams often represent our instinctual nature, primal desires, or aspects of our personality. Different animals carry different symbolic meanings based on their characteristics.",
+      "category": "instincts"
+    },
+    "house": {
+      "keywords": ["house", "home", "building", "room", "door", "window", "basement", "attic"],
+      "meaning": "Self and personal psyche",
+      "interpretation": "Houses typically represent the self or psyche. Different rooms may symbolize different aspects of your personality or life. The condition of the house reflects your current mental state.",
+      "category": "self"
+    },
+    "car": {
+      "keywords": ["car", "driving", "vehicle", "truck", "motorcycle", "crash", "traffic"],
+      "meaning": "Life direction and control",
+      "interpretation": "Vehicles often represent your journey through life and how much control you feel you have over your direction. The condition and control of the vehicle reflects your sense of autonomy.",
+      "category": "control"
+    },
+    "fire": {
+      "keywords": ["fire", "flame", "burning", "smoke", "explosion", "heat", "candle"],
+      "meaning": "Passion and transformation",
+      "interpretation": "Fire can represent passion, anger, purification, or transformation. It may indicate strong emotions, creative energy, or the need to burn away old patterns.",
+      "category": "passion"
+    },
+    "money": {
+      "keywords": ["money", "cash", "coins", "wealth", "poor", "rich", "bank", "treasure"],
+      "meaning": "Self-worth and values",
+      "interpretation": "Money in dreams often relates to self-worth, personal values, or how you value yourself and others. It may also represent power, security, or material concerns.",
+      "category": "worth"
+    },
+    "school": {
+      "keywords": ["school", "classroom", "teacher", "student", "exam", "test", "homework", "learning"],
+      "meaning": "Life lessons and personal growth",
+      "interpretation": "School dreams often represent life lessons you're learning or need to learn. They may indicate feelings about your performance in life or anxiety about being judged.",
+      "category": "growth"
+    },
+    "chase": {
+      "keywords": ["chase", "running", "escape", "pursuing", "hunting", "hiding", "fleeing"],
+      "meaning": "Avoidance and confrontation",
+      "interpretation": "Being chased often represents something in your waking life that you're trying to avoid or run away from. It may indicate the need to confront fears or unresolved issues.",
+      "category": "avoidance"
+    },
+    "teeth": {
+      "keywords": ["teeth", "tooth", "dental", "mouth", "bite", "chewing", "losing teeth"],
+      "meaning": "Communication and self-image",
+      "interpretation": "Teeth dreams often relate to communication, self-image, or feelings about your appearance. Losing teeth may indicate anxiety about aging, powerlessness, or loss of control.",
+      "category": "communication"
+    },
+    "pregnancy": {
+      "keywords": ["pregnant", "pregnancy", "baby", "birth", "giving birth", "newborn"],
+      "meaning": "New beginnings and creativity",
+      "interpretation": "Pregnancy dreams often symbolize new projects, ideas, or phases of life that are developing. They represent creativity, potential, and the birth of new aspects of yourself.",
+      "category": "creation"
+    },
+    "mirror": {
+      "keywords": ["mirror", "reflection", "looking glass", "image", "face"],
+      "meaning": "Self-reflection and identity",
+      "interpretation": "Mirrors in dreams often represent self-reflection, how you see yourself, or how you think others see you. They may indicate a need for introspection or self-examination.",
+      "category": "reflection"
+    },
+    "darkness": {
+      "keywords": ["dark", "darkness", "night", "shadow", "black", "blind", "lost"],
+      "meaning": "Unknown and unconscious",
+      "interpretation": "Darkness often represents the unknown, unconscious aspects of yourself, or situations where you feel lost or confused. It may also indicate depression or fear of the unknown.",
+      "category": "unknown"
+    }
+  },
+  "categories": {
+    "emotions": {
+      "name": "Emotions & Feelings",
+      "color": "#74B9FF",
+      "icon": "💭"
+    },
+    "freedom": {
+      "name": "Freedom & Liberation",
+      "color": "#00CEC9",
+      "icon": "🕊️"
+    },
+    "anxiety": {
+      "name": "Anxiety & Fear",
+      "color": "#E17055",
+      "icon": "😰"
+    },
+    "transformation": {
+      "name": "Change & Growth",
+      "color": "#6C5CE7",
+      "icon": "🦋"
+    },
+    "instincts": {
+      "name": "Instincts & Nature",
+      "color": "#00B894",
+      "icon": "🐺"
+    },
+    "self": {
+      "name": "Self & Identity",
+      "color": "#FDCB6E",
+      "icon": "🏠"
+    },
+    "control": {
+      "name": "Control & Direction",
+      "color": "#E84393",
+      "icon": "🚗"
+    },
+    "passion": {
+      "name": "Passion & Energy",
+      "color": "#D63031",
+      "icon": "🔥"
+    },
+    "worth": {
+      "name": "Worth & Values",
+      "color": "#F39C12",
+      "icon": "💰"
+    },
+    "growth": {
+      "name": "Learning & Growth",
+      "color": "#2ECC71",
+      "icon": "📚"
+    },
+    "avoidance": {
+      "name": "Avoidance & Fear",
+      "color": "#E74C3C",
+      "icon": "🏃"
+    },
+    "communication": {
+      "name": "Communication",
+      "color": "#3498DB",
+      "icon": "💬"
+    },
+    "creation": {
+      "name": "Creation & New Life",
+      "color": "#FF69B4",
+      "icon": "🌱"
+    },
+    "reflection": {
+      "name": "Self-Reflection",
+      "color": "#9B59B6",
+      "icon": "🪞"
+    },
+    "unknown": {
+      "name": "Mystery & Unknown",
+      "color": "#34495E",
+      "icon": "🌙"
+    }
+  }
+}
